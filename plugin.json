@@ -1,0 +1,18 @@
+{
+  "name": "gemini-neko-station-theme",
+  "displayName": "Gemini Neko Station Theme",
+  "description": "Antigravity Orbital Station dark theme featuring all 6 Gemini neko coworkers (AGY, Neon, Carbon, Argon, Helium, Hydrogen), dynamic seat-switching 4K/2.5K observation hall, Google Sans typography, and 60fps Gemini Spectrum-Shift motion.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tohsaka_Siyi",
+    "url": "https://github.com/wisiyia20010327-commits"
+  },
+  "homepage": "https://github.com/wisiyia20010327-commits/gemini-neko-station-theme",
+  "repository": "https://github.com/wisiyia20010327-commits/gemini-neko-station-theme",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Apply Gemini Neko Station Theme and preview the observation hall",
+    "Switch between Gemini Neon, Carbon, Helium, and Hydrogen to see dynamic desk switching",
+    "Check the 5-bay elemental lamp bench and floating orbital station in dark mode"
+  ]
+}

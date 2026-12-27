@@ -1,0 +1,12 @@
+# Runtime hook logs & local state (generated per user)
+hooks/events.jsonl
+hooks/state.json
+
+# Dynamically generated per-invocation SVG frames
+assets/chat_scene_*_*.svg
+assets/column_scrim_*_*.svg
+
+# Atomic temp files & OS clutter
+**/*.tmp.*
+.DS_Store
+Thumbs.db
