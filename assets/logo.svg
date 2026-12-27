@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1424"/>
+      <stop offset="100%" stop-color="#060A12"/>
+    </linearGradient>
+    <linearGradient id="hull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6F2FF"/>
+      <stop offset="55%" stop-color="#9AC8EA"/>
+      <stop offset="100%" stop-color="#5CC8FF"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#5CC8FF"/>
+      <stop offset="100%" stop-color="#F6BE65"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="208" height="208" rx="46" fill="url(#bg)" stroke="#5CC8FF" stroke-opacity="0.45" stroke-width="3"/>
+  <ellipse cx="128" cy="166" rx="74" ry="16" fill="none" stroke="url(#ring)" stroke-width="4"/>
+  <path d="M128 54 L182 178 L158 178 L144 142 L112 142 L98 178 L74 178 Z M128 96 L118 124 L138 124 Z" fill="url(#hull)"/>
+  <path d="M188 64 L192 74 L202 78 L192 82 L188 92 L184 82 L174 78 L184 74 Z" fill="#F6BE65"/>
+</svg>
