@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="none">
+  <defs>
+    <!-- Velvety Gemini App smoked glass reading surface -->
+    <linearGradient id="gemGlassH" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D121D" stop-opacity="0"/>
+      <stop offset="4.8%" stop-color="#0D121D" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#0B101A" stop-opacity="0.76"/>
+      <stop offset="95.2%" stop-color="#0D121D" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0D121D" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft floor luminance tame for comfortable long reading -->
+    <linearGradient id="gemFloorTame" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B101A" stop-opacity="0.06"/>
+      <stop offset="54%" stop-color="#0B101A" stop-opacity="0.04"/>
+      <stop offset="78%" stop-color="#0B101A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B101A" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <!-- Gemini Spectrum Shift atmospheric top aurora blooms -->
+    <radialGradient id="topAuroraA" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#FFD485" stop-opacity="0.06"/>
+      <stop offset="38%" stop-color="#FF8B38" stop-opacity="0.025"/>
+      <stop offset="76%" stop-color="#9B82FF" stop-opacity="0.008"/>
+      <stop offset="100%" stop-color="#9B82FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="topAuroraB" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#8AB4F8" stop-opacity="0.05"/>
+      <stop offset="45%" stop-color="#9B82FF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0D121D" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Gemini Composer soft bottom ambient focus bloom -->
+    <radialGradient id="composerBloom" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#FF8B38" stop-opacity="0.04"/>
+      <stop offset="42%" stop-color="#9B82FF" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#0D121D" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Spectrum Shift leading-edge top light ribbon (sharp bright head + diffused tail!) -->
+    <linearGradient id="topSweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9B82FF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#9B82FF" stop-opacity="0.24"/>
+      <stop offset="68%" stop-color="#FF8B38" stop-opacity="0.65"/>
+      <stop offset="88%" stop-color="#FFD485" stop-opacity="0.96"/>
+      <stop offset="94%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft organic edge light hairlines (no sharp cyber brackets!) -->
+    <linearGradient id="softEdgeV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD485" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#8AB4F8" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#9B82FF" stop-opacity="0.08"/>
+      <stop offset="85%" stop-color="#8AB4F8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFD485" stop-opacity="0"/>
+    </linearGradient>
+
+    <style>
+      .aurora-drift-a { transform-box: fill-box; transform-origin: center top; animation: none; }
+      .aurora-drift-b { transform-box: fill-box; transform-origin: center top; animation: none; }
+      .composer-breathe { animation: none; }
+      .top-sweep { animation: none; }
+      .edge-breathe { animation: none; }
+      @keyframes auroraDriftA {
+        0%, 100% { transform: translateX(-14%) scaleX(1.00); opacity: 0.85; }
+        50% { transform: translateX(14%) scaleX(1.12); opacity: 1.00; }
+      }
+      @keyframes auroraDriftB {
+        0%, 100% { transform: translateX(16%) scaleX(1.06); opacity: 0.72; }
+        50% { transform: translateX(-16%) scaleX(0.96); opacity: 0.96; }
+      }
+      @keyframes bloomBreathe {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1.0; }
+      }
+      @keyframes spectrumSweep {
+        0% { transform: translateX(-65%); opacity: 0; }
+        16% { opacity: 0.95; }
+        80% { opacity: 0.88; }
+        100% { transform: translateX(135%); opacity: 0; }
+      }
+      @keyframes edgePulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1.0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .aurora-drift-a, .aurora-drift-b, .composer-breathe, .top-sweep, .edge-breathe { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base velvety smoked glass -->
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#gemGlassH)"/>
+  <rect x="4%" y="0" width="92%" height="100%" fill="url(#gemFloorTame)"/>
+
+  <!-- Atmospheric Gemini Spectrum-Shift top aurora (Active Thinking presence) -->
+  <g class="aurora-drift-a">
+    <ellipse cx="42%" cy="0%" rx="46%" ry="19%" fill="url(#topAuroraA)"/>
+  </g>
+  <g class="aurora-drift-b">
+    <ellipse cx="62%" cy="0%" rx="42%" ry="16%" fill="url(#topAuroraB)"/>
+  </g>
+
+  <!-- Bottom composer soft ambient focus aura -->
+  <g class="composer-breathe">
+    <ellipse cx="50%" cy="100%" rx="44%" ry="13%" fill="url(#composerBloom)"/>
+  </g>
+
+  <!-- Spectrum Shift sharp-leading-edge top hairline sweep (only runs while Working!) -->
+  
+
+  <!-- Whisper-thin organic side light threads (replacing rigid cyber rails and L-brackets) -->
+  <g class="edge-breathe">
+    <rect x="0" y="0" width="1.1" height="100%" fill="url(#softEdgeV)"/>
+    <svg x="100%" y="0" overflow="visible">
+      <rect x="-1.1" y="0" width="1.1" height="100%" fill="url(#softEdgeV)"/>
+    </svg>
+  </g>
+</svg>
