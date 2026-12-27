@@ -1,0 +1,62 @@
+{
+  "id": "orbital-station",
+  "label": "Gemini Neko Station Theme",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0E131E",
+    "foreground": "#EEF3FA",
+    "primary": "#8AB4F8",
+    "primaryForeground": "#091324",
+    "codeForeground": "#A8D4FF",
+    "sidebar": "#0C111BEE",
+    "sidebarStrong": "#090D16",
+    "card": "#161D2BD6",
+    "cardStrong": "#1A2334F0",
+    "homeGlow": "#8AB4F830",
+    "border": "#9EC5FF26",
+    "borderStrong": "#9EC5FF4E",
+    "cardBorder": "#AECBFF36",
+    "cardBorderStrong": "#AECBFF62",
+    "link": "#8AB4F8",
+    "success": "#6DD5A8",
+    "warning": "#FDD663",
+    "error": "#F28B82"
+  },
+  "syntax": {
+    "comment": "#8A9BB8",
+    "punctuation": "#9FB2CE",
+    "property": "#8CD8FF",
+    "deleted": "#F28B82",
+    "inserted": "#6DD5A8",
+    "tag": "#8AB4F8",
+    "constant": "#FDD663",
+    "number": "#FDD663",
+    "string": "#7BE0B8",
+    "attrName": "#C0C4FF",
+    "builtin": "#8AB4F8",
+    "operator": "#A2BCE0",
+    "variable": "#EEF3FA",
+    "attrValue": "#7BE0B8",
+    "keyword": "#C5A3FF",
+    "function": "#84C5FF",
+    "className": "#FDE08B",
+    "regex": "#FFA8CC"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/agy_hall_v3_5_home_all6_up_4k.webp",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chat": {
+      "src": "assets/chat_fallback.svg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chatColumn": {
+      "src": "assets/column_scrim.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    }
+  }
+}
