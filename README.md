@@ -25,7 +25,7 @@
 - **Multi-Agent & Subagent Synergy / 双猫与多猫协同特效**
   When a subagent runs alongside the primary model, an animated glowing arc with traveling data packets connects their desks, a `+1 Subagent` / `Swarm` pill appears under the AGY host dock, and the chat column shifts into a dual-tone aurora scrim.
 - **Gemini Spectrum-Shift Motion / 60fps 丝滑微动效**
-  Zero-G floating orbital station, twinkling city lights & deep-space stars, breathing four-point Gemini sparkle (`✦`), and automatic switching to a compact corner pill on narrow viewports (`< 1080px`).
+  Zero-G floating orbital station, twinkling city lights & deep-space stars, breathing four-point sparkle (`✦`), luminous halo rings inspired by the Gemini App, and automatic switching to a compact corner pill on narrow viewports (`< 1080px`).
 - **Comfortable Smoked-Glass Dark Palette / 护眼深色阅读体验**
   Velvety dark orbital reading scrim (`#0E131E`) tuned for long coding and writing sessions, paired with embedded Google Sans typography.
 - **100% Local & Private / 纯本地运行**
@@ -61,15 +61,23 @@ It is an intentional **companion stage** reserved for the **[Hagemi Pet (`hagemi
 
 ## 📦 Installation / 安装方式
 
-### Option 1: Download ZIP (No Git Needed / 零命令行最简单方式)
+### Option 1: Antigravity CLI (One-Line Install / 最快一键安装)
+
+```bash
+agy plugin install https://github.com/wisiyia20010327-commits/gemini-neko-station-theme
+```
+
+Then select **Gemini Neko Station Theme** under **Settings → Appearance → Preset** (or click **Apply** on the plugin's page in **Plugins / Customizations**).
+
+### Option 2: Download ZIP (No CLI or Git Needed / 零命令行安装)
 
 1. Click the green **`<> Code`** button on this page and select **Download ZIP**.
 2. Extract the archive into your Antigravity plugins folder and rename the folder to `gemini-neko-station-theme`:
    - **Windows**: `%USERPROFILE%\.gemini\config\plugins\gemini-neko-station-theme`
    - **macOS / Linux**: `~/.gemini/config/plugins/gemini-neko-station-theme`
-3. Restart Antigravity (or refresh **Plugins / Customizations**), make sure **Gemini Neko Station Theme** is enabled, and click **Apply** under **Settings → Appearance → Preset** (or the plugin's Themes section).
+3. Restart Antigravity (or refresh **Plugins / Customizations**), make sure **Gemini Neko Station Theme** is enabled, and click **Apply** under **Settings → Appearance → Preset**.
 
-### Option 2: Git Clone
+### Option 3: Git Clone
 
 **Windows (PowerShell):**
 ```powershell
@@ -120,6 +128,16 @@ gemini-neko-station-theme/
 | **Gemini 4 Carbon / Helium / Hydrogen** | Multi-Agent Desk-Switching & Dual-Neko Synergy Testing（多工位切席实测与双猫协同验证） |
 | **GPT-6.3 Astra** | Initial Blender 3D Architectural Modeling Draft（早期 Blender 3D 场景初稿建模） |
 | **[@KCFindstr](https://github.com/KCFindstr) ([`hagemi-pet-agy`](https://github.com/KCFindstr/hagemi-pet-agy))** | Hagemi (哈基米) companion desktop pet referenced by the bottom-left glowing pedestal（左下角发光圆台彩蛋所适配的哈基米桌宠插件） |
+
+---
+
+## ⚠️ Disclaimer / 免责声明
+
+- This is an **unofficial, fan-made community project** and is **not affiliated with, endorsed by, sponsored by, or officially connected to Google** in any way.
+- The luminous halo rings, spectrum-shift comet trails, and four-point sparkle visual motifs in the SVG overlays are **inspired by the visual design language of the Gemini App**.
+- All trademarks, product names, and brand references belong to their respective owners.
+
+本项目为**非官方社区同人创作，与 Google 无关**，未获得 Google 官方背书、赞助或授权。界面中的流光光环、光谱拖尾与四角星芒动效设计**参考了 Gemini App 的视觉风格语言**，相关品牌与商标权益均归原权利人所有。
 
 ---
 
