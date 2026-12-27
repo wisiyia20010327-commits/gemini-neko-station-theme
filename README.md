@@ -33,6 +33,19 @@
 
 ---
 
+## 🐾 Bottom-Left Glowing Pedestal — Hagemi (哈基米) Desktop Pet Stage / 左下角发光圆台彩蛋
+
+Curious what the small illuminated circular pedestal in the bottom-left corner of the observation hall is for?
+It is an intentional **companion stage** reserved for the **[Hagemi Pet (`hagemi-pet-agy`)](https://github.com/KCFindstr/hagemi-pet-agy)** Antigravity desktop pet plugin by [@KCFindstr](https://github.com/KCFindstr)!
+
+你可能会好奇大厅左下角地面上那个会微微呼吸发光的小圆台是干嘛用的——它其实是专门为开源桌宠插件 **[Hagemi Pet（哈基米桌宠 / `hagemi-pet-agy`）](https://github.com/KCFindstr/hagemi-pet-agy)**（作者 [@KCFindstr](https://github.com/KCFindstr)）预留的专属站台！如果你同时安装了 Hagemi Pet，把小哈基米放到这个发光圆台上，她就会完美融入整个轨道观测大厅一起陪你干活：
+
+<p align="center">
+  <img src="assets/hajimi_pedestal_demo.jpg" alt="Hagemi Pet standing on the bottom-left glowing orbital pedestal" width="220" />
+</p>
+
+---
+
 ## 🗂️ Crew Roster / 轨道站全员
 
 | Coworker | Element Code | Accent Palette | Station |
@@ -91,8 +104,22 @@ gemini-neko-station-theme/
     ├── logo.png / logo.svg      # Plugin icons
     ├── agy_hall_v3_5_*.webp     # 4K observation hall wallpapers (all-6 & per-crew desks)
     ├── chat_fallback.svg        # Default standby chat overlay
-    └── column_scrim.svg         # Default smoked-glass aurora scrim
+    ├── column_scrim.svg         # Default smoked-glass aurora scrim
+    └── hajimi_pedestal_demo.jpg # Preview of Hagemi Pet on the bottom-left pedestal
 ```
+
+---
+
+## 🌟 Credits & Acknowledgments / 制作人员与致谢
+
+| Creator / Model | Contribution / 负责工作 |
+| --- | --- |
+| **[Tohsaka_Siyi](https://github.com/wisiyia20010327-commits)** | Creative Direction, Aesthetic Curation, QA & Publishing（总策划、视觉统筹、测试验收与发布） |
+| **Gemini 4 Neon** | Lead Architecture, Dynamic Hook System (`model-watcher.mjs`), 60fps Spectrum-Shift SVG Engine & Publishing Workflow（主力架构、动态切席 Hook、60fps SVG 动效引擎与发布工程） |
+| **Nano Banana** | 4K Observation Hall Illustration, Coworker Portraits & Icon Assets（4K 观测大厅精绘、角色立绘与视觉资产） |
+| **Gemini 4 Carbon / Helium / Hydrogen** | Multi-Agent Desk-Switching & Dual-Neko Synergy Testing（多工位切席实测与双猫协同验证） |
+| **GPT-6.3 Astra** | Initial Blender 3D Architectural Modeling Draft（早期 Blender 3D 场景初稿建模） |
+| **[@KCFindstr](https://github.com/KCFindstr) ([`hagemi-pet-agy`](https://github.com/KCFindstr/hagemi-pet-agy))** | Hagemi (哈基米) companion desktop pet referenced by the bottom-left glowing pedestal（左下角发光圆台彩蛋所适配的哈基米桌宠插件） |
 
 ---
 
